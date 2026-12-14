@@ -189,6 +189,8 @@
         margin-left: auto; font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase;
         color: #02140a; background: var(--green); padding: 3px 9px; font-weight: bold;
       }
+      .alert.live { border-left-color: var(--magenta); }
+      .badge.live { background: var(--magenta); color: #fff; }
       .alert p { margin: 7px 0 0; font-size: 0.9rem; color: var(--ink); }
       .alert .meta { font-size: 0.78rem; color: var(--ink-dim); margin-top: 5px; text-transform: uppercase; letter-spacing: 0.06em; }
 
@@ -310,8 +312,9 @@
           <div>
             <div class="op-label">// Operador en línea — acceso concedido</div>
             <h1 id="op-name">Alain <span class="neon">Quintero</span> García</h1>
-            <div class="role">Administrador de Redes · SWIFT · CIO/CTO</div>
+            <div class="role">Técnico de Software Móvil · Redes · SWIFT · CIO/CTO</div>
             <p class="summary">
+              <b>Técnico de Software Móvil</b> en FALCONTECH desde julio de 2025. Antes,
               Administrador de Redes con más de <b>5 años</b> de experiencia en soporte de entornos de
               servidores, más de <b>5 años</b> como administrador de <b>SWIFT</b> y más de <b>3 años</b>
               combinados como <b>CIO/CTO</b> en dos empresas. Experto en infraestructura de red, nube
@@ -339,7 +342,7 @@
               <dt>Correo</dt><dd><a href="mailto:alainqg28@gmail.com">alainqg28@gmail.com</a></dd>
               <dt>Teléfono</dt><dd><a href="tel:+5352010863">+53 5 201 0863</a></dd>
               <dt>En servicio</dt><dd>Desde 2011</dd>
-              <dt>Estado</dt><dd>Ciclo Banco Exterior de Cuba cerrado (07/2025)</dd>
+              <dt>Estado</dt><dd>Activo — FALCONTECH</dd>
             </dl>
           </aside>
         </div>
@@ -383,6 +386,12 @@
           <section class="panel grn" aria-labelledby="alerts-h">
             <span class="panel-tag">Historial de incidentes</span>
             <h2 id="alerts-h">Alertas resueltas</h2>
+
+            <article class="alert live">
+              <div class="alert-head"><span class="alert-id">ALRT-2025-07</span><span class="alert-title">Nuevo nodo: taller de celulares</span><span class="badge live">En curso</span></div>
+              <p>Se incorpora a FALCONTECH, taller de celulares en Mónaco, Diez de Octubre, como Técnico de Software Móvil: actualiza y reinstala firmware, instala apps, hace desbloqueos y respaldos, gestiona cuentas Google y Samsung y realiza el desbloqueo de cuenta Google (FRP) con verificación de propiedad. También coloca micas de hidrogel transparentes y antiespía y vende accesorios.</p>
+              <div class="meta">FALCONTECH · 07/2025 — presente</div>
+            </article>
 
             <article class="alert">
               <div class="alert-head"><span class="alert-id">ALRT-2020-07</span><span class="alert-title">Red bancaria bajo mando único</span><span class="badge">Resuelta</span></div>
@@ -437,6 +446,11 @@
             <span class="panel-tag">Registro de operaciones</span>
             <h2 id="log-h">Historial de servicio</h2>
             <ol class="log">
+              <li class="now">
+                <div class="when">07/2025 — PRESENTE<span class="live-tag">● En curso</span></div>
+                <div class="what">Técnico de Software Móvil</div>
+                <div class="where">FALCONTECH · Mónaco, Diez de Octubre, La Habana</div>
+              </li>
               <li>
                 <div class="when">07/2020 — 07/2025</div>
                 <div class="what">Administrador de Red</div>
@@ -706,8 +720,8 @@
         }
         var COMMANDS = {
           ayuda: "Comandos disponibles: whoami · experiencia · swift · stack · contacto · limpiar",
-          whoami: "Alain Quintero García — fue Administrador de Redes en el Banco Exterior de Cuba (2020–2025). +5 años en SWIFT, +5 en servidores, +3 como CIO/CTO. Base: La Habana.",
-          experiencia: "2011→ Red (Justicia) · 2012→ CIO/CTO (Justicia) · 2013→ Hardware + SWIFT (Banco Exterior) · 2015→ CIO/CTO (Banco Exterior) · 2017→ Admin SWIFT · 2020→ Admin de Red (hasta 07/2025)",
+          whoami: "Alain Quintero García — Técnico de Software Móvil en FALCONTECH, La Habana (desde 07/2025). Antes, Administrador de Redes en el Banco Exterior de Cuba (2020–2025). +5 años en SWIFT, +5 en servidores, +3 como CIO/CTO. Base: La Habana.",
+          experiencia: "2011→ Red (Justicia) · 2012→ CIO/CTO (Justicia) · 2013→ Hardware + SWIFT (Banco Exterior) · 2015→ CIO/CTO (Banco Exterior) · 2017→ Admin SWIFT · 2020→ Admin de Red (hasta 07/2025) · 2025→ Técnico de Software Móvil (FALCONTECH) [ACTUAL]",
           swift: "SWIFT: OPERATIVO ✓ — 5+ años administrando la mensajería financiera internacional del Banco Exterior de Cuba.",
           stack: "Arsenal cargado: pfSense · Docker · CheckMK · OceanStore · SQL Server · MySQL · PostgreSQL · MongoDB · ESXi · Proxmox · Mail Gateway · Squid · Postfix · n8n + IA. Detalle arriba, en el explorador.",
           contacto: "Correo: alainqg28@gmail.com · Teléfono: +53 5 201 0863 · Base: La Habana, Cuba. Canal abierto."
@@ -775,11 +789,12 @@
             ".sub{color:#555}.job{margin-bottom:14px}.job b{font-size:1.02em}.when{color:#0a6ebd;font-weight:bold}",
             "ul{margin:6px 0}</style></head><body>",
             "<h1>Alain Quintero García</h1>",
-            "<div class='sub'>Administrador de Redes · Administrador SWIFT · CIO/CTO<br>",
+            "<div class='sub'>Técnico de Software Móvil · Administrador de Redes · Administrador SWIFT · CIO/CTO<br>",
             "La Habana, Cuba · alainqg28@gmail.com · +53 5 201 0863</div>",
             "<h2>Resumen profesional</h2>",
-            "<p>Administrador de Redes con más de 5 años de experiencia en soporte de entornos de servidores, más de 5 años como administrador de SWIFT y más de 3 años combinados como CIO/CTO en dos empresas. Experto en infraestructura de red, nube y alta disponibilidad.</p>",
+            "<p>Técnico de Software Móvil en FALCONTECH (La Habana) desde julio de 2025. Antes, Administrador de Redes con más de 5 años de experiencia en soporte de entornos de servidores, más de 5 años como administrador de SWIFT y más de 3 años combinados como CIO/CTO en dos empresas. Experto en infraestructura de red, nube y alta disponibilidad.</p>",
             "<h2>Experiencia</h2>",
+            "<div class='job'><span class='when'>07/2025 — presente</span><br><b>Técnico de Software Móvil</b> — FALCONTECH, Mónaco, Diez de Octubre, La Habana</div>",
             "<div class='job'><span class='when'>07/2020 — 07/2025</span><br><b>Administrador de Red</b> — Banco Exterior de Cuba</div>",
             "<div class='job'><span class='when'>05/2017 — 07/2020</span><br><b>Administrador de SWIFT</b> — Banco Exterior de Cuba</div>",
             "<div class='job'><span class='when'>01/2015 — 05/2017</span><br><b>CIO/CTO</b> — Banco Exterior de Cuba</div>",
