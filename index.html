@@ -343,6 +343,8 @@
               <dt>Teléfono</dt><dd><a href="tel:+5352010863">+53 5 201 0863</a></dd>
               <dt>En servicio</dt><dd>Desde 2011</dd>
               <dt>Estado</dt><dd>Activo — FALCONTECH</dd>
+              <dt>Marcas</dt><dd>Samsung · Apple · Xiaomi · Motorola · Tecno</dd>
+              <dt>Volumen</dt><dd>Entre 20 y 50 equipos por semana</dd>
             </dl>
           </aside>
         </div>
@@ -515,6 +517,7 @@
           <button class="fbtn" type="button" data-filter="db" aria-pressed="false">Bases de datos</button>
           <button class="fbtn" type="button" data-filter="correo" aria-pressed="false">Correo y proxy</button>
           <button class="fbtn" type="button" data-filter="auto" aria-pressed="false">Automatización e IA</button>
+          <button class="fbtn" type="button" data-filter="movil" aria-pressed="false">Taller móvil</button>
         </div>
         <div class="tech-grid" id="tech-grid"></div>
         <div class="readout" id="readout" aria-live="polite">
@@ -538,13 +541,14 @@
             <button class="cbtn" type="button" data-cmd="whoami">whoami</button>
             <button class="cbtn" type="button" data-cmd="experiencia">experiencia</button>
             <button class="cbtn" type="button" data-cmd="swift">swift --estado</button>
+            <button class="cbtn" type="button" data-cmd="movil">movil</button>
             <button class="cbtn" type="button" data-cmd="contacto">contacto</button>
             <button class="cbtn" type="button" data-cmd="ayuda">ayuda</button>
           </div>
           <form class="term-form" id="term-form">
             <span aria-hidden="true">&gt;_</span>
             <input id="term-input" type="text" autocomplete="off" spellcheck="false"
-              placeholder="Escribe un comando: whoami, experiencia, swift, stack, contacto, ayuda…"
+              placeholder="Escribe un comando: whoami, experiencia, swift, movil, stack, contacto, ayuda…"
               aria-label="Escribe un comando para la terminal" />
             <button class="cbtn" type="submit">Ejecutar</button>
           </form>
@@ -676,7 +680,21 @@
           { name: "Squid", cat: "correo", catLabel: "Correo y proxy",
             desc: "Proxy caché web: acelera la navegación, ahorra ancho de banda y controla qué tráfico sale de la red." },
           { name: "Agentes de IA con n8n", cat: "auto", catLabel: "Automatización e IA",
-            desc: "Automatización de flujos con n8n y agentes de inteligencia artificial: tareas repetitivas que se ejecutan solas mientras el operador se concentra en lo crítico." }
+            desc: "Automatización de flujos con n8n y agentes de inteligencia artificial: tareas repetitivas que se ejecutan solas mientras el operador se concentra en lo crítico." },
+          { name: "Odin", cat: "movil", catLabel: "Taller móvil",
+            desc: "Herramienta para cargar firmware oficial en equipos Samsung: actualizar o reinstalar el sistema cuando el teléfono lo necesita." },
+          { name: "UnlockTool", cat: "movil", catLabel: "Taller móvil",
+            desc: "Herramienta de servicio multimarca del taller para firmware y desbloqueos." },
+          { name: "Chimera", cat: "movil", catLabel: "Taller móvil",
+            desc: "Herramienta de servicio multimarca para trabajos de software en el taller." },
+          { name: "3uTools", cat: "movil", catLabel: "Taller móvil",
+            desc: "Gestor para iPhone: firmware, instalación de apps y respaldos." },
+          { name: "ADB/Fastboot", cat: "movil", catLabel: "Taller móvil",
+            desc: "Las herramientas de línea de comandos de Android para hablar con el equipo: instalar apps, cargar imágenes y diagnosticar." },
+          { name: "Global Unlocker", cat: "movil", catLabel: "Taller móvil",
+            desc: "Herramienta de servicio del taller para desbloqueos." },
+          { name: "General Unlocker", cat: "movil", catLabel: "Taller móvil",
+            desc: "Herramienta de servicio del taller para desbloqueos." }
         ];
         var grid = document.getElementById("tech-grid");
         var readout = document.getElementById("readout");
@@ -719,11 +737,12 @@
           termBody.scrollTop = termBody.scrollHeight;
         }
         var COMMANDS = {
-          ayuda: "Comandos disponibles: whoami · experiencia · swift · stack · contacto · limpiar",
+          ayuda: "Comandos disponibles: whoami · experiencia · swift · movil · stack · contacto · limpiar",
+          movil: "TALLER: EN LÍNEA ✓ — Técnico de Software Móvil en FALCONTECH. Entre 20 y 50 equipos por semana. Marcas: Samsung · Apple · Xiaomi · Motorola · Tecno. Herramientas: Odin · UnlockTool · Chimera · 3uTools · ADB/Fastboot · Global Unlocker · General Unlocker.",
           whoami: "Alain Quintero García — Técnico de Software Móvil en FALCONTECH, La Habana (desde 07/2025). Antes, Administrador de Redes en el Banco Exterior de Cuba (2020–2025). +5 años en SWIFT, +5 en servidores, +3 como CIO/CTO. Base: La Habana.",
           experiencia: "2011→ Red (Justicia) · 2012→ CIO/CTO (Justicia) · 2013→ Hardware + SWIFT (Banco Exterior) · 2015→ CIO/CTO (Banco Exterior) · 2017→ Admin SWIFT · 2020→ Admin de Red (hasta 07/2025) · 2025→ Técnico de Software Móvil (FALCONTECH) [ACTUAL]",
           swift: "SWIFT: OPERATIVO ✓ — 5+ años administrando la mensajería financiera internacional del Banco Exterior de Cuba.",
-          stack: "Arsenal cargado: pfSense · Docker · CheckMK · OceanStore · SQL Server · MySQL · PostgreSQL · MongoDB · ESXi · Proxmox · Mail Gateway · Squid · Postfix · n8n + IA. Detalle arriba, en el explorador.",
+          stack: "Arsenal cargado: pfSense · Docker · CheckMK · OceanStore · SQL Server · MySQL · PostgreSQL · MongoDB · ESXi · Proxmox · Mail Gateway · Squid · Postfix · n8n + IA. Taller móvil: Odin · UnlockTool · Chimera · 3uTools · ADB/Fastboot · Global Unlocker · General Unlocker. Detalle arriba, en el explorador.",
           contacto: "Correo: alainqg28@gmail.com · Teléfono: +53 5 201 0863 · Base: La Habana, Cuba. Canal abierto."
         };
         function runCmd(raw) {
@@ -748,6 +767,7 @@
           ["sys", "[OK] Red ............ pfSense respondiendo"],
           ["sys", "[OK] SWIFT .......... canal verificado"],
           ["sys", "[OK] Servidores ..... ESXi / Proxmox / Docker nominales"],
+          ["sys", "[OK] Taller móvil ... Odin / UnlockTool / ADB en línea"],
           ["", "Bienvenido, visitante. Escribe «ayuda» o pulsa un comando para interrogar al sistema."]
         ];
         if (reduced) {
@@ -803,6 +823,8 @@
             "<div class='job'><span class='when'>04/2011 — 06/2012</span><br><b>Administrador de Red</b> — Dirección Provincial de Justicia, La Habana</div>",
             "<h2>Tecnologías</h2>",
             "<p>pfSense, Docker, CheckMK, OceanStore, Microsoft SQL Server, MySQL, PostgreSQL, MongoDB, ESXi, Proxmox, Mail Gateway, Squid, Postfix, agentes de IA con n8n.</p>",
+            "<h2>Herramientas móviles</h2>",
+            "<p>Odin, UnlockTool, Chimera, 3uTools, ADB/Fastboot, Global Unlocker, General Unlocker. Marcas: Samsung, Apple, Xiaomi, Motorola, Tecno. Entre 20 y 50 equipos atendidos por semana.</p>",
             "<h2>Habilidades</h2>",
             "<ul><li>Instalación de hardware</li><li>Gestión del sistema</li><li>Relaciones con proveedores</li><li>Seguridad de la red</li><li>Colaboración en equipo</li><li>Comunicación verbal y escrita</li><li>Copias de seguridad</li><li>Soporte al usuario</li><li>Resolución de problemas</li><li>Instalación de software</li></ul>",
             "<h2>Educación</h2>",
